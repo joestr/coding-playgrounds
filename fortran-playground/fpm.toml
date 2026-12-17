@@ -1,0 +1,9 @@
+name = "fortran-playground"
+version = "0.1.0"
+license = "license"
+author = "Joel Strasser"
+maintainer = "j.strasser@leeb-balkone.com"
+copyright = "Copyright 2026, Joel Strasser"
+
+#[library]
+#type = "shared"
